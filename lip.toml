@@ -1,0 +1,24 @@
+format = 4
+id = "github.com/Deredaya03/JocsPrint-Distribution"
+version = "0.1.0"
+
+[info]
+name = "JocsPrint"
+description = "Client-side schematics, holograms, validation and assisted Easy Place for Minecraft Bedrock Windows. Experimental."
+tags = ["utility", "visual", "technology", "litematica", "schematic"]
+
+[[variants.""]]
+side = "client"
+platform = "win-x64"
+preserve = ["mods/JocsPrint/projects/", "mods/JocsPrint/schematics/", "mods/JocsPrint/config/", "mods/JocsPrint/controls.cfg", "mods/JocsPrint/ui-theme.cfg"]
+
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina#client" = "26.60.5"
+
+[[variants."".assets]]
+type = "zip"
+urls = ["https://github.com/Deredaya03/JocsPrint-Distribution/releases/download/v{{version}}/JocsPrint-client-windows-x64.zip"]
+place = [{ src = "JocsPrint/", dest = "mods/JocsPrint/" }]
+
+[variants."".hooks]
+post_install = ['powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File mods/JocsPrint/scripts/install-launcher-materials.ps1 -Instance .']
