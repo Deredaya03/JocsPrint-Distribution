@@ -1,5 +1,11 @@
 # Historial de distribución
 
+## 0.1.3
+
+- Dev.137: tabla de materiales con inventario, shulkers transportadas y ubicaciones de cajas abiertas. Contenido recordado separado del porcentaje confirmado.
+- Minivisor toggle con iconos y cantidades, capa o estructura completa; accion reasignable en Controles.
+- Recuento incremental y memoria de cajas por sesion. Conteos nativos y revision visual pendientes del usuario.
+
 ## 0.1.2
 
 - Compilado dev.136: captura de hojas con update_bit activo, incluidos pale_oak_leaves; conserva persistencia y agua y mantiene distancia Java como aproximada.
