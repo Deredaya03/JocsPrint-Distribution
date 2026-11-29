@@ -1,5 +1,11 @@
 # Historial de distribución
 
+## 0.1.2
+
+- Compilado dev.136: captura de hojas con update_bit activo, incluidos pale_oak_leaves; conserva persistencia y agua y mantiene distancia Java como aproximada.
+- Registro local de estados y coordenadas ante conversiones no soportadas; no se sustituyen bloques desconocidos por aire.
+- Regresión de exportación/relectura de una selección de 39x38x41 (60762 celdas). Reproducción dentro de Minecraft pendiente.
+
 ## 0.1.1
 
 - Compilado dev.135: puertas de valla con postes, travesaños y hojas abiertas, cuatro orientaciones y altura entre muros, con textura por madera.
