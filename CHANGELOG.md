@@ -1,5 +1,10 @@
 # Historial de distribución
 
+## 0.1.4
+
+- Dev.138: materiales precalculados por escena y capa; abrir lista y activar minivisor no vacian los conteos.
+- Actualizacion incremental en frames UI aunque el mundo local este pausado, con presupuesto acotado; revision visual pendiente.
+
 ## 0.1.3
 
 - Dev.137: tabla de materiales con inventario, shulkers transportadas y ubicaciones de cajas abiertas. Contenido recordado separado del porcentaje confirmado.
