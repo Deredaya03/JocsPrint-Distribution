@@ -1,5 +1,10 @@
 # Historial de distribución
 
+## 0.1.5
+
+- Dev.139: Reunir descuenta contenido de shulkers conocidas; ejemplo 1091 menos 1088 deja 3. Tienes suma inventario y cajas conocidas con asterisco de ultima vista.
+- Lista y minivisor comparten el descuento; Total y Faltan de construccion se conservan. Revision visual pendiente.
+
 ## 0.1.4
 
 - Dev.138: materiales precalculados por escena y capa; abrir lista y activar minivisor no vacian los conteos.
