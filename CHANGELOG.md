@@ -1,5 +1,10 @@
 # Historial de distribución
 
+## 0.1.6
+
+- Dev.140: selector Solo inventario / Inventario y shulkers para lista, ubicaciones y minivisor.
+- Preferencia guardada dentro de config, sin reiniciar la cache de materiales. Revision visual pendiente.
+
 ## 0.1.5
 
 - Dev.139: Reunir descuenta contenido de shulkers conocidas; ejemplo 1091 menos 1088 deja 3. Tienes suma inventario y cajas conocidas con asterisco de ultima vista.
