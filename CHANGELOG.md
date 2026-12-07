@@ -1,5 +1,10 @@
 # Historial de distribución
 
+## 0.1.9
+
+- Dev.143: lista de litematicas en filas de una sola linea, seis por pagina, con coordenadas editables y botones alineados.
+- Nombre, ojo, X/Y/Z, Ver 3D y eliminar compactos; revision visual pendiente.
+
 ## 0.1.8
 
 - Dev.142: ojo de materiales con curvas suavizadas, iris y pupila, diagonal separada para oculto y tinte de boton adaptado al tema.

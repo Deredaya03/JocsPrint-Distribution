@@ -1,1 +1,1 @@
-9f74fe78b5eae452c147c488e6d2459739d06d3c4a31da72c438d4113ff0004b  JocsPrint-client-windows-x64.zip
+a950aa178b0d52cf351dca0efb882cbff2041d1be95df40f7e538db0876a3f78  JocsPrint-client-windows-x64.zip
