@@ -1,6 +1,6 @@
 format = 4
 id = "github.com/Deredaya03/JocsPrint-Distribution"
-version = "0.1.7"
+version = "0.1.8"
 
 [info]
 name = "JocsPrint"

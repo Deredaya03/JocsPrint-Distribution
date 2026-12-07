@@ -1,5 +1,10 @@
 # Historial de distribución
 
+## 0.1.8
+
+- Dev.142: ojo de materiales con curvas suavizadas, iris y pupila, diagonal separada para oculto y tinte de boton adaptado al tema.
+- Geometria cacheada y misma funcion de mostrar/ocultar. Revision visual pendiente.
+
 ## 0.1.7
 
 - Dev.141: ojo por fila de materiales para mostrar/ocultar ese tipo en los hologramas.
