@@ -1,5 +1,10 @@
 # Historial de distribución
 
+## 0.1.10
+
+- Dev.144: campos, boton Ver 3D y gaps mas compactos en Litematicas, sin reducir fuentes.
+- Panel mas estrecho con las mismas seis filas y controles. Revision visual pendiente.
+
 ## 0.1.9
 
 - Dev.143: lista de litematicas en filas de una sola linea, seis por pagina, con coordenadas editables y botones alineados.
