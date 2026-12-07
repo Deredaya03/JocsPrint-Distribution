@@ -1,9 +1,9 @@
 {
-  "packageVersion": "0.1.6",
-  "modVersion": "0.1.0-dev.140",
+  "packageVersion": "0.1.7",
+  "modVersion": "0.1.0-dev.141",
   "platform": "win-x64",
   "bedrock": "1.26.60.05",
-  "sha256": "67b5de87de01b58260854b6368554c1d57b2696e065f7c2ff8c8c078a7b202f8",
-  "dllSha256": "d7ce7a823ece50a15d761185dbfe12b441e98dd7aa2726f8b2825a56631b995f",
+  "sha256": "6d0e6f3d05dfa1389734f4e0fbe5559e6ae44655214f37f1fd43c9cbc699389d",
+  "dllSha256": "c9441238dc6e5e57d2f02fa573593b2445b105a2936a2c2e754cd4e72c5054b0",
   "experimental": true
 }

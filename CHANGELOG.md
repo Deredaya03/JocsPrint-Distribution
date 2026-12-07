@@ -1,5 +1,10 @@
 # Historial de distribución
 
+## 0.1.7
+
+- Dev.141: ojo por fila de materiales para mostrar/ocultar ese tipo en los hologramas.
+- Mostrar todos / Ocultar todos en la lista, compatibles con capas y multiples lites, sin modificar conteos. Revision visual pendiente.
+
 ## 0.1.6
 
 - Dev.140: selector Solo inventario / Inventario y shulkers para lista, ubicaciones y minivisor.
