@@ -1,5 +1,10 @@
 # Historial de distribución
 
+## 0.1.11
+
+- Dev.145: creacion de lites hasta 262144 celdas (64x64x64 incluyendo aire), con exportacion y reapertura completas dentro del mismo presupuesto.
+- Limites de holograma y visor alineados; pruebas de exportacion/relectura de cada celda. Revision nativa pendiente.
+
 ## 0.1.10
 
 - Dev.144: campos, boton Ver 3D y gaps mas compactos en Litematicas, sin reducir fuentes.
