@@ -1,5 +1,10 @@
 # Historial de distribución
 
+## 0.1.12
+
+- Dev.146: exportacion propia a un unico .mcpack, con fragmentos de hasta 30x30x30, texturas, geometria, litematicas e instrucciones de colocacion.
+- Seccion Exportar y accion reasignable; soportes de armadura JP 1, JP 2, etc. Importacion y revision visual nativas pendientes.
+
 ## 0.1.11
 
 - Dev.145: creacion de lites hasta 262144 celdas (64x64x64 incluyendo aire), con exportacion y reapertura completas dentro del mismo presupuesto.
