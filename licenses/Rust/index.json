@@ -1,0 +1,252 @@
+{
+  "cargoLockSha256": "0614726c2c6b8ad5258d62a09371b75e4651bc7690986259deb1e3f513ed8412",
+  "packages": [
+    {
+      "crate": "adler2",
+      "version": "2.0.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "adler2-2.0.1/LICENSE-0BSD",
+        "adler2-2.0.1/LICENSE-APACHE",
+        "adler2-2.0.1/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "bitflags",
+      "version": "2.13.2",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "bitflags-2.13.2/LICENSE-APACHE",
+        "bitflags-2.13.2/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "cc",
+      "version": "1.14.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "cc-1.14.0/LICENSE-APACHE",
+        "cc-1.14.0/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "cfg-if",
+      "version": "1.0.5",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "cfg-if-1.0.5/LICENSE-APACHE",
+        "cfg-if-1.0.5/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "crc32fast",
+      "version": "1.5.6",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "crc32fast-1.5.6/LICENSE-APACHE",
+        "crc32fast-1.5.6/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "fdeflate",
+      "version": "0.3.7",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "fdeflate-0.3.7/LICENSE-APACHE",
+        "fdeflate-0.3.7/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "find-msvc-tools",
+      "version": "0.1.18",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "find-msvc-tools-0.1.18/LICENSE-APACHE",
+        "find-msvc-tools-0.1.18/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "flate2",
+      "version": "1.1.11",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "flate2-1.1.11/LICENSE-APACHE",
+        "flate2-1.1.11/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "itoa",
+      "version": "1.0.19",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "itoa-1.0.19/LICENSE-APACHE",
+        "itoa-1.0.19/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "memchr",
+      "version": "2.8.4",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "memchr-2.8.4/COPYING",
+        "memchr-2.8.4/LICENSE-MIT",
+        "memchr-2.8.4/UNLICENSE"
+      ]
+    },
+    {
+      "crate": "miniz_oxide",
+      "version": "0.8.9",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "miniz_oxide-0.8.9/LICENSE",
+        "miniz_oxide-0.8.9/LICENSE-APACHE.md",
+        "miniz_oxide-0.8.9/LICENSE-MIT.md",
+        "miniz_oxide-0.8.9/LICENSE-ZLIB.md"
+      ]
+    },
+    {
+      "crate": "miniz_oxide",
+      "version": "0.9.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "miniz_oxide-0.9.1/LICENSE",
+        "miniz_oxide-0.9.1/LICENSE-APACHE.md",
+        "miniz_oxide-0.9.1/LICENSE-MIT.md",
+        "miniz_oxide-0.9.1/LICENSE-ZLIB.md"
+      ]
+    },
+    {
+      "crate": "png",
+      "version": "0.18.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "png-0.18.1/LICENSE-APACHE",
+        "png-0.18.1/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "proc-macro2",
+      "version": "1.0.107",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "proc-macro2-1.0.107/LICENSE-APACHE",
+        "proc-macro2-1.0.107/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "quote",
+      "version": "1.0.47",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "quote-1.0.47/LICENSE-APACHE",
+        "quote-1.0.47/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "serde",
+      "version": "1.0.230",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "serde-1.0.230/LICENSE-APACHE",
+        "serde-1.0.230/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "serde_core",
+      "version": "1.0.230",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "serde_core-1.0.230/LICENSE-APACHE",
+        "serde_core-1.0.230/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "serde_derive",
+      "version": "1.0.230",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "serde_derive-1.0.230/LICENSE-APACHE",
+        "serde_derive-1.0.230/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "serde_json",
+      "version": "1.0.157",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "serde_json-1.0.157/LICENSE-APACHE",
+        "serde_json-1.0.157/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "shlex",
+      "version": "2.0.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "shlex-2.0.1/LICENSE-APACHE",
+        "shlex-2.0.1/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "simd-adler32",
+      "version": "0.3.10",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "simd-adler32-0.3.10/LICENSE.md"
+      ]
+    },
+    {
+      "crate": "syn",
+      "version": "3.0.10",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "syn-3.0.10/LICENSE-APACHE",
+        "syn-3.0.10/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "thiserror",
+      "version": "2.0.21",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "thiserror-2.0.21/LICENSE-APACHE",
+        "thiserror-2.0.21/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "thiserror-impl",
+      "version": "2.0.21",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "thiserror-impl-2.0.21/LICENSE-APACHE",
+        "thiserror-impl-2.0.21/LICENSE-MIT"
+      ]
+    },
+    {
+      "crate": "unicode-ident",
+      "version": "1.0.27",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "unicode-ident-1.0.27/LICENSE-APACHE",
+        "unicode-ident-1.0.27/LICENSE-MIT",
+        "unicode-ident-1.0.27/LICENSE-UNICODE"
+      ]
+    },
+    {
+      "crate": "zlib-rs",
+      "version": "0.6.9",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "zlib-rs-0.6.9/LICENSE"
+      ]
+    },
+    {
+      "crate": "zmij",
+      "version": "1.0.23",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "zmij-1.0.23/LICENSE-MIT"
+      ]
+    }
+  ]
+}
