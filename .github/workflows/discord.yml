@@ -1,0 +1,45 @@
+name: JocsPrint Discord
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Enviar a Discord (desactivado genera solo una vista previa)
+        type: boolean
+        default: false
+  release:
+    types: [published]
+permissions:
+  contents: read
+jobs:
+  announce:
+    if: github.event_name == 'release' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Preparar generador
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y python3-pil fonts-dejavu-core
+      - name: Crear anuncio
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SEND: ${{ github.event_name != 'workflow_dispatch' || inputs.publish }}
+        run: |
+          if [ "$SEND" = true ] && [ -n "$DISCORD_WEBHOOK_URL" ]; then
+            /usr/bin/python3 .github/announce.py classic --send
+          else
+            echo "::notice::Solo vista previa. Para enviar, configura DISCORD_WEBHOOK_URL y activa el envío."
+            /usr/bin/python3 .github/announce.py classic
+          fi
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch'
+        with:
+          name: anuncio-classic
+          path: |
+            banner.png
+            preview.json
+          retention-days: 3
